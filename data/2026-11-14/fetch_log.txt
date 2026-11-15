@@ -1,0 +1,2 @@
+2026-11-15 20:17:29 REQ1 https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261114&response=json
+2026-11-15 20:17:31 FMTQIK 沒有今天這一列：休市或尚未公布，停止
